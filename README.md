@@ -1,9 +1,5 @@
 ## Hola mundo 👋
-
-<!--
-**AlfredoAF94/AlfredoAF94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
+QA Tester especializado en pruebas de funcionalidad y diseño, positivas y negativas, casos prueba y listas de comprobación
 
 - 🔭 Actualmente ando buscando aplicar mis conocimientos como QA
 - 🌱 Estoy aprendiendo a mejorar mis habilidades
